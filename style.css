@@ -1,0 +1,277 @@
+/* --- Global Styles --- */
+:root {
+    --main-green: #388e3c;
+    --dark-green: #2e7d32;
+    --light-green: #e8f5e9; /* We'll use this for the icon background */
+    --main-brown: #8d6e63;
+    --dark-brown: #795548;
+    --bg-gray: #f7f9fa;
+    --text-dark: #333;
+    --text-light: #555;
+    --card-bg-light: #fdfdfd; /* A slightly off-white for the feature cards */
+}
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-gray);
+    color: var(--text-dark);
+}
+
+/* --- Header --- */
+.main-header {
+    background-color: var(--main-green);
+    color: white;
+    padding: 18px 25px;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+
+.header-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.main-header p {
+    margin: 4px 0 0;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* --- Main Content & Cards --- */
+.content-container {
+    padding: 20px;
+    width: 100%;
+    max-width: 700px;
+    margin: 20px auto;
+    box-sizing: border-box;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    padding: 24px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* --- View 1: Selection --- */
+.selection-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+.main-illustration {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.verified-badge {
+    display: inline-block;
+    background-color: var(--light-green);
+    color: var(--dark-green);
+    padding: 5px 12px;
+    border-radius: 16px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-top: 0;
+}
+
+.trusted-text {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    margin: 8px 0 0;
+}
+
+.select-prompt {
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    font-weight: 500;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* --- Button Container --- */
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap; /* For small screens */
+    width: 100%;
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    min-width: 200px;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.button i {
+    margin-right: 10px;
+}
+
+.btn-upload {
+    background-color: var(--main-green);
+    color: white;
+}
+.btn-upload:hover {
+    background-color: var(--dark-green);
+}
+
+.btn-take-photo {
+    background-color: var(--main-brown);
+    color: white;
+}
+.btn-take-photo:hover {
+    background-color: var(--dark-brown);
+}
+
+.btn-cancel {
+    background-color: #f0f0f0;
+    color: var(--text-dark);
+    margin-top: 10px;
+    width: 100%;
+}
+.btn-cancel:hover {
+    background-color: #e0e0e0;
+}
+
+
+/* --- View 2: Camera --- */
+.video-wrapper {
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #000;
+    margin-bottom: 20px;
+    line-height: 0;
+}
+
+#video {
+    width: 100%;
+    height: auto;
+}
+
+#confirm-snap-button {
+    width: 100%;
+}
+
+/* --- View 3: Loader --- */
+.spinner {
+    border: 5px solid var(--light-green);
+    border-top: 5px solid var(--main-green);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 20px auto 25px auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* --- View 4: Result --- */
+#result-breed {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--main-green);
+    margin: 0 0 5px 0;
+}
+
+#result-confidence {
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    margin: 0 0 25px 0;
+}
+
+/* ===== NEW FEATURE STYLES ===== */
+
+.features-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Stack them vertically */
+    gap: 15px;
+    width: 100%;
+    margin-top: 30px; /* Add space above the features */
+    border-top: 1px solid #eee; /* Add a separator line */
+    padding-top: 30px;
+}
+
+.feature-card {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    background: var(--card-bg-light);
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    border: 1px solid #eee;
+    transition: all 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.07);
+}
+
+.feature-icon {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: var(--light-green);
+    color: var(--main-green);
+    font-size: 1.4rem;
+    margin-right: 15px;
+}
+
+.feature-text h3 {
+    margin: 0 0 4px 0;
+    font-size: 1.1rem;
+    color: var(--text-dark);
+}
+
+.feature-text p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--text-light);
+    line-height: 1.4;
+}
+
+
+/* ===== Link for Feature Card ===== */
+a.feature-link {
+    text-decoration: none; /* Removes the underline */
+    color: inherit; /* Makes it use the default text color */
+}

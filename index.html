@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pashu-Pramaan: Breed Identifier</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-content">
+            <h1>Cattle Breed Identifier</h1>
+            <p>AI-Powered Breed Recognition For Farmers</p>
+        </div>
+    </header>
+
+    <main class="content-container">
+
+        <div id="selection-view" class="card">
+
+            <div class="selection-info">
+                <img src="images/hero.png" alt="Farmer with cattle" class="main-illustration">
+
+                <div class="verified-badge">
+                    <span>Verified by AI</span>
+                </div>
+                <p class="trusted-text">Trusted Agriculture Technology</p>
+            </div>
+
+            <p class="select-prompt">Select an image to identify the breed</p>
+
+            <div class="button-container">
+                <input type="file" id="upload-input" accept="image/*" style="display: none;">
+                <label for="upload-input" class="button btn-upload">
+                    <i class="fas fa-upload"></i>
+                    Upload Photo
+                </label>
+                <button id="snap-button" class="button btn-take-photo">
+                    <i class="fas fa-camera"></i>
+                    Take Photo
+                </button>
+            </div>
+
+            <div class="features-grid">
+                <a href="livestock.html" class="feature-link">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-cow"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>My Livestock</h3>
+                            <p>View and manage your cattle and buffalo</p>
+                        </div>
+                    </div>
+                </a>
+
+
+
+
+
+                <a href="health.html" class="feature-link">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-heart-pulse"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>Health & Feed Insights</h3>
+                            <p>Get personalized health and nutrition recommendations</p>
+                        </div>
+                    </div>
+                </a>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comment-dots"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h3>Ask AI Assistant</h3>
+                        <p>Get instant answers to your farming questions</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="camera-view" class="card" style="display: none;">
+        </div>
+
+        <div id="loader-view" class="card" style="display: none;">
+        </div>
+
+        <div id="result-view" class="card" style="display: none;">
+        </div>
+
+    </main>
+
+    <canvas id="upload-canvas" style="display: none;"></canvas>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

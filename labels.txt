@@ -1,0 +1,50 @@
+0:Amritmahal
+1:Ayrshire
+2:Bargur
+3:Dangi
+4:Deoni
+5:Gir
+6:Hallikar
+7:Hariana
+8:Himachali Pahari
+9:Kangayam
+10:Kankrej
+11:Kenkatha
+12:Khariar
+13:Khillari
+14:Konkan Kapila
+15:Kosali
+16:Krishna_Valley
+17:Ladakhi
+18:Lakhimi
+19:Malnad_gidda
+20:Mewati
+21:Nari
+22:Nimari
+23:Ongole
+24:Poda Thirupu
+25:Pulikulam
+26:Punganur
+27:Purnea
+28:Rathi
+29:Red kandhari
+30:Red_Sindhi
+31:Sahiwal
+32:Shweta Kapila
+33:Tharparkar
+34:Umblachery
+35:Vechur
+36:bachaur
+37:badri
+38:bhelai
+39:dagri
+40:gangatari
+41:gaolao
+42:ghumsari
+43:kherigarh
+44:malvi
+45:motu
+46:nagori
+47:ponwar
+48:siri
+49:thutho

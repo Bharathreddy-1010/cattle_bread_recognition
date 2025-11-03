@@ -1,0 +1,161 @@
+/* --- Global Styles --- */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #fcfaf8; /* The cream background from your screenshot */
+    color: #333;
+}
+
+/* --- Header --- */
+.livestock-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+.back-arrow {
+    font-size: 1.4rem;
+    color: #333;
+    text-decoration: none;
+}
+
+.header-title {
+    text-align: center;
+}
+
+.header-title h1 {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.header-title p {
+    margin: 4px 0 0;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.add-button {
+    font-size: 1.1rem;
+    color: white;
+    background-color: #388e3c; /* Main green */
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- Animal List --- */
+.animal-list-container {
+    padding: 20px;
+}
+
+.animal-list-container h2 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.animal-card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    padding: 20px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.animal-info {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.animal-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    background-color: #f0f0f0;
+    object-fit: cover;
+}
+
+.animal-details {
+    flex-grow: 1;
+    margin-left: 15px;
+}
+
+.animal-details h3 {
+    margin: 0 0 4px 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.animal-details p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.animal-actions {
+    font-size: 1rem;
+    color: #999;
+}
+
+.animal-actions i {
+    cursor: pointer;
+    margin-left: 15px;
+}
+
+.animal-actions .fa-trash {
+    color: #e53935; /* Red for delete */
+}
+
+/* --- Stats Pills --- */
+.animal-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.stat-pill {
+    background: #f0f0f0;
+    border-radius: 10px;
+    padding: 10px;
+    flex: 1; /* Make all pills equal width */
+    text-align: center;
+}
+
+.stat-pill h4 {
+    margin: 0 0 2px 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.stat-pill p {
+    margin: 0;
+    font-size: 0.8rem;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-pill.milk {
+    background-color: #e8f5e9; /* Light green */
+    color: #388e3c; /* Dark green */
+}
+
+.stat-pill.milk h4 {
+    color: #388e3c;
+}
