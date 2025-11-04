@@ -1,0 +1,7 @@
+flask
+flask-cors
+tensorflow-macos  
+tensorflow-metal
+pillow
+numpy
+google-generativeai
